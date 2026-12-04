@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -e
+
+uv sync
+uv run pre-commit install
+
+# git config --global user.name ""
+# git config --global user.email ""
