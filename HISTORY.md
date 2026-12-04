@@ -58,3 +58,10 @@ uv add --dev 'ty==0.0.112'
 ```
 
 Update the `rev` of [ty-pre-commit](https://github.com/astral-sh/ty-pre-commit) from `v0.0.63` to `v0.0.112`.
+
+### initialize git-crypt and add GPG user
+
+```shell
+git-crypt init
+git-crypt add-gpg-user "nolan <272226345+NolanJX@users.noreply.github.com>"
+```
