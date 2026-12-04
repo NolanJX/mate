@@ -21,7 +21,7 @@
 	// "remoteUser": "root"
 
 	"remoteEnv": {
-		"UV_PROJECT_ENVIRONMENT": "/home/vscode/meta-devcontainer.venv"
+		"UV_PROJECT_ENVIRONMENT": "/home/vscode/mate-devcontainer.venv"
 	},
 
 	"postCreateCommand": "bash .devcontainer/post-create.sh"
