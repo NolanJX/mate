@@ -6,7 +6,9 @@ readme = "README.md"
 # Ruff uses the minimum of this range as its target-version — https://docs.astral.sh/ruff/settings/#target-version
 # ty uses the minimum of this range as its python-version — https://docs.astral.sh/ty/python-version/
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "openai>=3.63.0",
+]
 
 [dependency-groups]
 dev = [
